@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>SmartBuddy AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin>
+
+    <link href=
+    "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="chat-container">
+
+        <div class="header">
+
+            <h1>Alap AI</h1>
+
+            <p>Your Personal Virtual Companion</p>
+
+            <button id="themeButton"
+            onclick="toggleTheme()">
+            🌙 Dark
+            </button>
+
+        </div>
+
+        <div id="chatbox">
+
+            <div class="bot-message">
+                Hello! I'm Alap AI 👋
+            </div>
+
+            <div class="bot-message">
+                What should I call you?
+            </div>
+
+        </div>
+
+        <div class="typing" id="typing">
+            Alap AI is typing...
+        </div>
+
+        <div class="input-area">
+
+            <input type="text"
+            id="userInput"
+            placeholder="Type your message here...">
+
+            <button onclick="sendMessage()">
+                SEND
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
